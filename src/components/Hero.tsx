@@ -112,7 +112,7 @@ export default function Hero() {
             className="mt-8 max-w-2xl text-slate-400 text-base sm:text-lg leading-relaxed"
           >
             Computer Engineering student crafting full-stack web apps, Arduino smart systems, game mechanics, and
-            robust server networks. I bridge low-level hardware design and C++ programming with modern
+            robust server networks. I__ bridge low-level hardware design and C++ programming with modern
             product development — from embedded firmware to Node.js backends and Luau.
           </motion.p>
 
